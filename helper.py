@@ -95,11 +95,17 @@ def gravitational_parameter(mass):
 
 def vis_viva_velocity(mu, radius_km, semimajor_axis_km):
     """
-    Vis-viva equation:
+    The Vis-viva equation for the instantaneous velocity of a body that is located
+    on an orbit around another body is called:
 
         v = sqrt(mu * (2/r - 1/a))
 
     radius and semimajor axis are supplied in km.
+
+    v is the relative speed of the two bodies
+    r is the distance between the two bodies
+    a is the length of the semi-major axis (a > 0 for ellipses, a → ∞ for parabolas, and a < 0 for hyperbolas)
+    μ is the standard gravitational parameter, the product of GM (G is the gravitational constant, M is the mass of the central body)
     """
     r = km_to_m(radius_km)
     a = km_to_m(semimajor_axis_km)
