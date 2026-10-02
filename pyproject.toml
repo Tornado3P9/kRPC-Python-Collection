@@ -1,17 +1,17 @@
 [project]
-name = "kRPC-Python-Collection"
+name = "krpc-python-collection"
 version = "0.1.0"
 description = "Python scripts for controlling Rockets in the KSP space simulator"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "krpc>=0.6.0",
     "simple-pid>=2.0.1",
 ]
 
 [project.scripts]
-kRPC-Python-Collection = "kRPC-Python-Collection:main"
+krpc-python-collection = "krpc_python_collection:main"
 
 [build-system]
-requires = ["uv_build>=0.12.11,<0.13.0"]
+requires = ["uv_build>=0.12.20,<0.13.0"]
 build-backend = "uv_build"

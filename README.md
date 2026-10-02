@@ -45,23 +45,23 @@ uv sync
 
 ```bash
 deactivate &> /dev/null; source ./.venv/bin/activate
-python launch.py --help
-python launch.py
+python src/launch.py --help
+python src/launch.py
 ```
 
 **or using `uv`**
 
 ```bash
-uv run launch.py --help
-uv run launch.py
+uv run src/launch.py --help
+uv run src/launch.py
 ```
 
 **Instead of using just the default settings you might want to customize some parameters:**
 
 ```bash
-uv run launch.py --target 95000 --compass 225 --ag5 True
+uv run src/launch.py --target 95000 --compass 225 --ag5 True
 ```
 
 ```bash
-uv run maneuver_node.py --circularize_at pe
+uv run src/maneuver_node.py --circularize_at pe
 ```
