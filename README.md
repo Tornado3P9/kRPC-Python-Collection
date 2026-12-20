@@ -65,3 +65,14 @@ uv run src/launch.py --target 95000 --compass 225 --ag5 True
 ```bash
 uv run src/maneuver_node.py --circularize_at pe
 ```
+
+## Really cool stuff:
+
+- [Building an Autopilot to Reach Orbit in KSP (Automatic Gravity Turns with kOS) – Orbital Green Friend](https://youtu.be/eGU9EKibPVI)
+- [Rebuilding Maneuver Nodes From Scratch in KSP (with kOS) – Orbital Green Friend](https://youtu.be/Wkhiwxw49oI)
+- [Can you do Orbit Determination in Kerbal Space Program? – Jamie Logan Aerospace](https://youtu.be/tRvQYuK3agk)
+- [KSP - Let's Do The Math – Playlist – Mike Aben](https://www.youtube.com/playlist?list=PLB3Ia8aQsDKgAa9pyjeSDic49oi591zqC)
+- [Astro 310 Lessons – Playlist – USAFA Astronautics & Space Ops](https://www.youtube.com/playlist?list=PLhKnLRfabC1ZHGLdA4TBBmsyP6LVRX9w2)
+- [Geostationary, Molniya, Tundra, Polar & Sun Synchronous Orbits Explained – Scott Manley](https://youtu.be/PZAkiXNJIqc)
+- [Why Spacecraft Are Using These Crazy Routes To The Moon - Weak Stability and Ballistic Capture. – Scott Manley](https://youtu.be/WVrWcbyOmxY)
+- [Christopher Scott Vaughen](https://www.youtube.com/@csvaughen/videos)
